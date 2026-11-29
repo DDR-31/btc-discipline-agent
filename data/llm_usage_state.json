@@ -15,26 +15,26 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.7-flash": {
-      "requests_today": 13,
+      "requests_today": 14,
       "success_today": 0,
-      "errors_today": 13,
-      "last_used_utc": "2026-11-29T22:02:29.351072+00:00",
+      "errors_today": 14,
+      "last_used_utc": "2026-11-29T23:02:35.729539+00:00",
       "last_status": "http_error",
       "last_mode": "fallback",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-11-29T22:17:29.351081+00:00"
+      "cooldown_until_utc": "2026-11-29T23:17:35.729550+00:00"
     },
     "gemini-3.5-flash": {
-      "requests_today": 14,
-      "success_today": 8,
+      "requests_today": 15,
+      "success_today": 9,
       "errors_today": 6,
-      "last_used_utc": "2026-11-29T22:02:32.771422+00:00",
-      "last_status": "http_error",
+      "last_used_utc": "2026-11-29T23:02:57.296870+00:00",
+      "last_status": "ok",
       "last_mode": "fallback",
-      "last_response_status": 503,
+      "last_response_status": 200,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-11-29T22:17:32.771432+00:00"
+      "cooldown_until_utc": ""
     },
     "gemini-2.5-flash-lite": {
       "requests_today": 3,
@@ -48,10 +48,10 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.8-flash": {
-      "requests_today": 11,
+      "requests_today": 12,
       "success_today": 0,
-      "errors_today": 11,
-      "last_used_utc": "2026-11-29T22:02:26.334161+00:00",
+      "errors_today": 12,
+      "last_used_utc": "2026-11-29T23:02:29.616318+00:00",
       "last_status": "exception",
       "last_mode": "deep_primary",
       "last_response_status": 503,
