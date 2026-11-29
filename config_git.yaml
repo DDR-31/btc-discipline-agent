@@ -1,7 +1,7 @@
 symbol: BTC/USDT
 
 portfolio:
-  usdt: 233.7715042
+  usdt: 260.83124356
   btc: 0.00226512
   target_btc_min_pct: 50
   target_btc_max_pct: 75
@@ -9,7 +9,7 @@ portfolio:
   reserve_architecture:
     tier_1_hard_floor_usdt: 100
     tier_2_op_buffer_usdt: 15
-    tier_3_tactical_usdt: 118.77
+    tier_3_tactical_usdt: 145.83
 
 mental:
   state: calm
@@ -436,6 +436,6 @@ llm:
     recovery_gap_pct_threshold: 10
 
 recovery:
-  initial_capital_usdt: 380
+  initial_capital_usdt: 469.34
   target_months: 3
   target_mode: break_even_first
