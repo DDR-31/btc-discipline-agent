@@ -1,18 +1,18 @@
 {
   "quota_date_pacific": "2026-11-29",
-  "grounded_runs_today": 2,
-  "last_grounding_bucket_utc": "2026-11-29T12:00Z",
+  "grounded_runs_today": 4,
+  "last_grounding_bucket_utc": "2026-11-29T16:00Z",
   "models": {
     "gemini-2.5-flash": {
-      "requests_today": 4,
-      "success_today": 0,
-      "errors_today": 4,
-      "last_used_utc": "2026-11-29T12:01:01.400848+00:00",
-      "last_status": "http_error",
+      "requests_today": 6,
+      "success_today": 1,
+      "errors_today": 5,
+      "last_used_utc": "2026-11-29T16:01:21.334740+00:00",
+      "last_status": "ok",
       "last_mode": "grounding",
-      "last_response_status": 503,
+      "last_response_status": 200,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-11-29T12:16:01.400859+00:00"
+      "cooldown_until_utc": ""
     },
     "gemini-3.7-flash": {
       "requests_today": 8,
@@ -37,10 +37,10 @@
       "cooldown_until_utc": ""
     },
     "gemini-2.5-flash-lite": {
-      "requests_today": 2,
-      "success_today": 2,
+      "requests_today": 3,
+      "success_today": 3,
       "errors_today": 0,
-      "last_used_utc": "2026-11-29T12:00:59.788920+00:00",
+      "last_used_utc": "2026-11-29T16:01:10.048806+00:00",
       "last_status": "ok",
       "last_mode": "grounding_researcher",
       "last_response_status": 200,
