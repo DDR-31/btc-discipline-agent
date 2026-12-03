@@ -4,10 +4,10 @@
   "last_grounding_bucket_utc": "2026-12-02T16:00Z",
   "models": {
     "gemini-2.5-flash": {
-      "requests_today": 18,
-      "success_today": 14,
+      "requests_today": 19,
+      "success_today": 15,
       "errors_today": 4,
-      "last_used_utc": "2026-12-03T01:00:58.224813+00:00",
+      "last_used_utc": "2026-12-03T02:01:49.558274+00:00",
       "last_status": "ok",
       "last_mode": "fallback",
       "last_response_status": 200,
@@ -26,37 +26,37 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.8-flash": {
-      "requests_today": 15,
+      "requests_today": 16,
       "success_today": 0,
-      "errors_today": 15,
-      "last_used_utc": "2026-12-03T01:00:52.778159+00:00",
+      "errors_today": 16,
+      "last_used_utc": "2026-12-03T02:01:45.588662+00:00",
       "last_status": "http_error",
       "last_mode": "deep_primary",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-03T01:15:52.778172+00:00"
+      "cooldown_until_utc": "2026-12-03T02:16:45.588673+00:00"
     },
     "gemini-3.7-flash": {
-      "requests_today": 16,
+      "requests_today": 17,
       "success_today": 1,
-      "errors_today": 15,
-      "last_used_utc": "2026-12-03T01:00:52.905506+00:00",
+      "errors_today": 16,
+      "last_used_utc": "2026-12-03T02:01:45.703864+00:00",
       "last_status": "http_error",
       "last_mode": "fallback",
       "last_response_status": 429,
       "last_error": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See",
-      "cooldown_until_utc": "2026-12-03T01:15:52.905518+00:00"
+      "cooldown_until_utc": "2026-12-03T02:16:45.703876+00:00"
     },
     "gemini-3.5-flash": {
-      "requests_today": 15,
+      "requests_today": 16,
       "success_today": 3,
-      "errors_today": 12,
-      "last_used_utc": "2026-12-03T01:00:56.754372+00:00",
+      "errors_today": 13,
+      "last_used_utc": "2026-12-03T02:01:48.104096+00:00",
       "last_status": "http_error",
       "last_mode": "fallback",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-03T01:15:56.754386+00:00"
+      "cooldown_until_utc": "2026-12-03T02:16:48.104108+00:00"
     }
   }
 }
