@@ -4,12 +4,12 @@
   "last_grounding_bucket_utc": "2026-12-08T08:00Z",
   "models": {
     "gemini-2.5-flash": {
-      "requests_today": 6,
-      "success_today": 2,
+      "requests_today": 7,
+      "success_today": 3,
       "errors_today": 4,
-      "last_used_utc": "2026-12-08T10:00:54.804436+00:00",
+      "last_used_utc": "2026-12-08T12:01:29.241104+00:00",
       "last_status": "ok",
-      "last_mode": "grounding",
+      "last_mode": "fallback",
       "last_response_status": 200,
       "last_error": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
       "cooldown_until_utc": ""
@@ -26,37 +26,37 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.7-flash": {
-      "requests_today": 2,
+      "requests_today": 3,
       "success_today": 0,
-      "errors_today": 2,
-      "last_used_utc": "2026-12-08T11:01:25.541552+00:00",
+      "errors_today": 3,
+      "last_used_utc": "2026-12-08T12:01:25.804304+00:00",
       "last_status": "http_error",
       "last_mode": "fallback",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-08T11:16:25.541561+00:00"
+      "cooldown_until_utc": "2026-12-08T12:16:25.804314+00:00"
     },
     "gemini-3.5-flash": {
-      "requests_today": 2,
+      "requests_today": 3,
       "success_today": 2,
-      "errors_today": 0,
-      "last_used_utc": "2026-12-08T11:02:01.883926+00:00",
-      "last_status": "ok",
+      "errors_today": 1,
+      "last_used_utc": "2026-12-08T12:01:27.867317+00:00",
+      "last_status": "http_error",
       "last_mode": "fallback",
-      "last_response_status": 200,
-      "last_error": "",
-      "cooldown_until_utc": ""
+      "last_response_status": 503,
+      "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "cooldown_until_utc": "2026-12-08T12:16:27.867329+00:00"
     },
     "gemini-3.8-flash": {
-      "requests_today": 1,
+      "requests_today": 2,
       "success_today": 0,
-      "errors_today": 1,
-      "last_used_utc": "2026-12-08T11:00:55.246666+00:00",
+      "errors_today": 2,
+      "last_used_utc": "2026-12-08T12:00:59.898001+00:00",
       "last_status": "http_error",
       "last_mode": "deep_primary",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-08T11:15:55.246675+00:00"
+      "cooldown_until_utc": "2026-12-08T12:15:59.898011+00:00"
     }
   }
 }
