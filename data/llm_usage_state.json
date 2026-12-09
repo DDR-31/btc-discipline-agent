@@ -1,13 +1,13 @@
 {
   "quota_date_pacific": "2026-12-09",
-  "grounded_runs_today": 2,
+  "grounded_runs_today": 4,
   "last_grounding_bucket_utc": "2026-12-09T08:00Z",
   "models": {
     "gemini-2.5-flash": {
-      "requests_today": 2,
-      "success_today": 1,
-      "errors_today": 1,
-      "last_used_utc": "2026-12-09T08:01:00.895393+00:00",
+      "requests_today": 4,
+      "success_today": 2,
+      "errors_today": 2,
+      "last_used_utc": "2026-12-09T09:01:17.794400+00:00",
       "last_status": "ok",
       "last_mode": "grounding",
       "last_response_status": 200,
@@ -15,10 +15,10 @@
       "cooldown_until_utc": ""
     },
     "gemini-2.5-flash-lite": {
-      "requests_today": 1,
-      "success_today": 1,
+      "requests_today": 2,
+      "success_today": 2,
       "errors_today": 0,
-      "last_used_utc": "2026-12-09T08:00:59.057598+00:00",
+      "last_used_utc": "2026-12-09T09:01:16.091254+00:00",
       "last_status": "ok",
       "last_mode": "grounding_researcher",
       "last_response_status": 200,
