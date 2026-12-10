@@ -26,37 +26,37 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.8-flash": {
-      "requests_today": 8,
+      "requests_today": 9,
       "success_today": 0,
-      "errors_today": 8,
-      "last_used_utc": "2026-12-10T18:00:59.072278+00:00",
+      "errors_today": 9,
+      "last_used_utc": "2026-12-10T19:01:03.770468+00:00",
       "last_status": "http_error",
       "last_mode": "deep_primary",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-10T18:15:59.072289+00:00"
+      "cooldown_until_utc": "2026-12-10T19:16:03.770479+00:00"
     },
     "gemini-3.7-flash": {
-      "requests_today": 8,
+      "requests_today": 9,
       "success_today": 0,
-      "errors_today": 8,
-      "last_used_utc": "2026-12-10T18:00:59.953032+00:00",
+      "errors_today": 9,
+      "last_used_utc": "2026-12-10T19:01:04.500552+00:00",
       "last_status": "http_error",
       "last_mode": "fallback",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-10T18:15:59.953042+00:00"
+      "cooldown_until_utc": "2026-12-10T19:16:04.500562+00:00"
     },
     "gemini-3.5-flash": {
-      "requests_today": 8,
-      "success_today": 1,
+      "requests_today": 9,
+      "success_today": 2,
       "errors_today": 7,
-      "last_used_utc": "2026-12-10T18:01:00.608318+00:00",
-      "last_status": "http_error",
+      "last_used_utc": "2026-12-10T19:01:19.488309+00:00",
+      "last_status": "ok",
       "last_mode": "fallback",
-      "last_response_status": 503,
+      "last_response_status": 200,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-10T18:16:00.608329+00:00"
+      "cooldown_until_utc": ""
     }
   }
 }
