@@ -26,10 +26,10 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.8-flash": {
-      "requests_today": 18,
-      "success_today": 10,
+      "requests_today": 19,
+      "success_today": 11,
       "errors_today": 8,
-      "last_used_utc": "2026-12-10T05:02:28.211601+00:00",
+      "last_used_utc": "2026-12-10T06:01:03.777265+00:00",
       "last_status": "ok",
       "last_mode": "deep_primary",
       "last_response_status": 200,
