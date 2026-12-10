@@ -26,15 +26,15 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.8-flash": {
-      "requests_today": 10,
-      "success_today": 0,
+      "requests_today": 11,
+      "success_today": 1,
       "errors_today": 10,
-      "last_used_utc": "2026-12-10T20:02:28.177487+00:00",
-      "last_status": "exception",
+      "last_used_utc": "2026-12-10T21:01:14.501223+00:00",
+      "last_status": "ok",
       "last_mode": "deep_primary",
-      "last_response_status": 503,
+      "last_response_status": 200,
       "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-      "cooldown_until_utc": "2026-12-10T19:16:03.770479+00:00"
+      "cooldown_until_utc": ""
     },
     "gemini-3.7-flash": {
       "requests_today": 10,
