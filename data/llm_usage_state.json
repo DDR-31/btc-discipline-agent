@@ -4,59 +4,59 @@
   "last_grounding_bucket_utc": "2026-12-11T12:00Z",
   "models": {
     "gemini-2.5-flash": {
-      "requests_today": 6,
+      "requests_today": 7,
       "success_today": 3,
-      "errors_today": 3,
-      "last_used_utc": "2026-12-11T12:01:04.593453+00:00",
-      "last_status": "ok",
-      "last_mode": "grounding",
-      "last_response_status": 200,
-      "last_error": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
-      "cooldown_until_utc": ""
+      "errors_today": 4,
+      "last_used_utc": "2026-12-11T13:01:01.978815+00:00",
+      "last_status": "http_error",
+      "last_mode": "fallback",
+      "last_response_status": 503,
+      "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "cooldown_until_utc": "2026-12-11T13:16:01.978824+00:00"
     },
     "gemini-2.5-flash-lite": {
-      "requests_today": 3,
-      "success_today": 3,
+      "requests_today": 4,
+      "success_today": 4,
       "errors_today": 0,
-      "last_used_utc": "2026-12-11T12:01:02.975572+00:00",
+      "last_used_utc": "2026-12-11T13:01:03.627989+00:00",
       "last_status": "ok",
-      "last_mode": "grounding_researcher",
+      "last_mode": "fallback",
       "last_response_status": 200,
       "last_error": "",
       "cooldown_until_utc": ""
     },
     "gemini-3.8-flash": {
-      "requests_today": 3,
+      "requests_today": 4,
       "success_today": 0,
-      "errors_today": 3,
-      "last_used_utc": "2026-12-11T11:01:09.052435+00:00",
+      "errors_today": 4,
+      "last_used_utc": "2026-12-11T13:00:56.952095+00:00",
       "last_status": "http_error",
       "last_mode": "deep_primary",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-11T11:16:09.052448+00:00"
+      "cooldown_until_utc": "2026-12-11T13:15:56.952105+00:00"
     },
     "gemini-3.7-flash": {
-      "requests_today": 3,
+      "requests_today": 4,
       "success_today": 0,
-      "errors_today": 3,
-      "last_used_utc": "2026-12-11T11:01:09.424913+00:00",
+      "errors_today": 4,
+      "last_used_utc": "2026-12-11T13:01:01.074488+00:00",
       "last_status": "http_error",
       "last_mode": "fallback",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-11T11:16:09.424926+00:00"
+      "cooldown_until_utc": "2026-12-11T13:16:01.074496+00:00"
     },
     "gemini-3.5-flash": {
-      "requests_today": 3,
+      "requests_today": 4,
       "success_today": 1,
-      "errors_today": 2,
-      "last_used_utc": "2026-12-11T11:01:09.977632+00:00",
+      "errors_today": 3,
+      "last_used_utc": "2026-12-11T13:01:01.461000+00:00",
       "last_status": "http_error",
       "last_mode": "fallback",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-11T11:16:09.977646+00:00"
+      "cooldown_until_utc": "2026-12-11T13:16:01.461008+00:00"
     }
   }
 }
