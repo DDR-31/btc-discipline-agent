@@ -4,10 +4,10 @@
   "last_grounding_bucket_utc": "2026-12-16T08:00Z",
   "models": {
     "gemini-2.5-flash": {
-      "requests_today": 9,
-      "success_today": 3,
+      "requests_today": 10,
+      "success_today": 4,
       "errors_today": 6,
-      "last_used_utc": "2026-12-16T17:02:36.464272+00:00",
+      "last_used_utc": "2026-12-17T03:05:29.852768+00:00",
       "last_status": "ok",
       "last_mode": "fallback",
       "last_response_status": 200,
@@ -26,10 +26,10 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.7-flash": {
-      "requests_today": 13,
+      "requests_today": 14,
       "success_today": 1,
-      "errors_today": 12,
-      "last_used_utc": "2026-12-17T02:02:30.892720+00:00",
+      "errors_today": 13,
+      "last_used_utc": "2026-12-17T03:03:58.329950+00:00",
       "last_status": "exception",
       "last_mode": "fallback",
       "last_response_status": 429,
@@ -37,25 +37,25 @@
       "cooldown_until_utc": "2026-12-17T01:16:09.017325+00:00"
     },
     "gemini-3.5-flash": {
-      "requests_today": 12,
+      "requests_today": 13,
       "success_today": 9,
-      "errors_today": 3,
-      "last_used_utc": "2026-12-17T02:03:04.938370+00:00",
-      "last_status": "ok",
+      "errors_today": 4,
+      "last_used_utc": "2026-12-17T03:05:28.406944+00:00",
+      "last_status": "exception",
       "last_mode": "fallback",
       "last_response_status": 200,
       "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
       "cooldown_until_utc": ""
     },
     "gemini-3.8-flash": {
-      "requests_today": 16,
+      "requests_today": 17,
       "success_today": 4,
-      "errors_today": 12,
-      "last_used_utc": "2026-12-17T02:01:00.799765+00:00",
-      "last_status": "http_error",
+      "errors_today": 13,
+      "last_used_utc": "2026-12-17T03:02:28.244452+00:00",
+      "last_status": "exception",
       "last_mode": "deep_primary",
       "last_response_status": 503,
-      "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
       "cooldown_until_utc": "2026-12-17T02:16:00.799776+00:00"
     }
   }
