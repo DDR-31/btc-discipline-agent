@@ -26,11 +26,11 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.8-flash": {
-      "requests_today": 3,
-      "success_today": 2,
+      "requests_today": 4,
+      "success_today": 3,
       "errors_today": 1,
-      "last_used_utc": "2026-12-20T11:02:34.353675+00:00",
-      "last_status": "exception",
+      "last_used_utc": "2026-12-20T13:02:02.350704+00:00",
+      "last_status": "ok",
       "last_mode": "deep_primary",
       "last_response_status": 200,
       "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
