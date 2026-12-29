@@ -4,10 +4,10 @@
   "last_grounding_bucket_utc": "2026-12-29T12:00Z",
   "models": {
     "gemini-2.5-flash": {
-      "requests_today": 7,
-      "success_today": 3,
+      "requests_today": 8,
+      "success_today": 4,
       "errors_today": 4,
-      "last_used_utc": "2026-12-29T13:03:05.593213+00:00",
+      "last_used_utc": "2026-12-29T15:01:58.342145+00:00",
       "last_status": "ok",
       "last_mode": "fallback",
       "last_response_status": 200,
@@ -26,37 +26,37 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.8-flash": {
-      "requests_today": 5,
-      "success_today": 0,
-      "errors_today": 5,
-      "last_used_utc": "2026-12-29T14:02:33.368076+00:00",
-      "last_status": "exception",
-      "last_mode": "deep_primary",
-      "last_response_status": 503,
-      "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-      "cooldown_until_utc": "2026-12-29T13:16:25.870527+00:00"
-    },
-    "gemini-3.7-flash": {
       "requests_today": 6,
       "success_today": 0,
       "errors_today": 6,
-      "last_used_utc": "2026-12-29T14:04:03.445709+00:00",
-      "last_status": "exception",
+      "last_used_utc": "2026-12-29T15:01:51.337767+00:00",
+      "last_status": "http_error",
+      "last_mode": "deep_primary",
+      "last_response_status": 503,
+      "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "cooldown_until_utc": "2026-12-29T15:16:51.337778+00:00"
+    },
+    "gemini-3.7-flash": {
+      "requests_today": 7,
+      "success_today": 0,
+      "errors_today": 7,
+      "last_used_utc": "2026-12-29T15:01:52.254297+00:00",
+      "last_status": "http_error",
       "last_mode": "fallback",
       "last_response_status": 503,
-      "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-      "cooldown_until_utc": "2026-12-29T13:16:28.321081+00:00"
+      "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "cooldown_until_utc": "2026-12-29T15:16:52.254307+00:00"
     },
     "gemini-3.5-flash": {
-      "requests_today": 6,
+      "requests_today": 7,
       "success_today": 3,
-      "errors_today": 3,
-      "last_used_utc": "2026-12-29T14:05:16.609659+00:00",
-      "last_status": "ok",
+      "errors_today": 4,
+      "last_used_utc": "2026-12-29T15:01:53.758919+00:00",
+      "last_status": "http_error",
       "last_mode": "fallback",
-      "last_response_status": 200,
-      "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-      "cooldown_until_utc": ""
+      "last_response_status": 503,
+      "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "cooldown_until_utc": "2026-12-29T15:16:53.758930+00:00"
     }
   }
 }
